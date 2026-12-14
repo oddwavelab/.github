@@ -1,0 +1,26 @@
+<p align="center">
+  <a href="https://oddwavelab.com">
+    <img src="https://raw.githubusercontent.com/oddwavelab/.github/main/assets/oddwave-github-banner.png" alt="Oddwave Lab" width="100%" />
+  </a>
+</p>
+
+**Oddwave Lab** builds real-science shaders, procedural studio tools, and interactive space worlds for **Unity 6, Unreal Engine 5, Blender 5.3+, and Godot 4** — crafted with **0% generative AI**.
+
+### Open Repositories & Support
+
+| Repository | Purpose |
+| :--- | :--- |
+| [**oddwave-sky-forge-importers**](https://github.com/oddwavelab/oddwave-sky-forge-importers) | Free MIT-licensed Blender, Unity 6 URP, and Godot 4 importers for 8K 16-bit EXR space HDRIs |
+| [**blender-support**](https://github.com/oddwavelab/blender-support/issues) | Public issue tracker and support hub for Oddwave Lab Blender Extensions (*Orbit Planets*, *Hardline Lite*) |
+
+### Free Browser Labs & Flagships
+
+- **Web Hub & Catalog:** [oddwavelab.com](https://oddwavelab.com)
+- **Sky Forge (Free Browser 8K Space HDRI Lab):** [oddwavelab.com/forge/](https://oddwavelab.com/forge/)
+- **Signal Forge (Procedural Sci-Fi Audio Synth):** [oddwavelab.com/tools/signal-forge/](https://oddwavelab.com/tools/signal-forge/)
+- **EXR Viewer (Browser 16/32-bit EXR Inspector):** [oddwavelab.com/tools/exr-viewer/](https://oddwavelab.com/tools/exr-viewer/)
+- **YouTube Demos & Soundscapes:** [@oddwavelab](https://www.youtube.com/@oddwavelab) · [@oddwave_space](https://www.youtube.com/@oddwave_space)
+
+---
+
+<sub>Commercial, broadcast, and studio licensing on every flagship release. Contact: <a href="mailto:contact@oddwavelab.com">contact@oddwavelab.com</a></sub>
