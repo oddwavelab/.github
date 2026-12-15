@@ -30,3 +30,5 @@
 ---
 
 <sub>Commercial, broadcast, and studio licensing on every flagship release. Contact: <a href="mailto:contact@oddwavelab.com">contact@oddwavelab.com</a></sub>
+- **[Oddwave Variant Forge (Blender 5.3+)](https://github.com/oddwavelab/oddwave-variant-forge-blender)** — Batch render material variants, multiple cameras, and offline client approval sheets.
+- **[Oddwave Hardline (Blender 5.2 LTS / 5.3+)](https://github.com/oddwavelab/oddwave-hardline-blender)** — 1-click procedural sci-fi hard-surface detailing, 0-overlap UVs, Cycles PBR baking, and `_LOD0`/`_LOD1` game exports.
