@@ -11,6 +11,7 @@
 | Repository | Purpose |
 | :--- | :--- |
 | [**oddwave-sky-forge-importers**](https://github.com/oddwavelab/oddwave-sky-forge-importers) | Free MIT-licensed Blender, Unity 6 URP, and Godot 4 importers for 8K 16-bit EXR space HDRIs |
+| [**oddwave-exr-viewer**](https://github.com/oddwavelab/oddwave-exr-viewer) | Free MIT-licensed browser 16/32-bit OpenEXR (.exr) viewer & exposure checker for Blender multilayer, AgX/ACES, PIZ/DWAA & NaN/Inf |
 | [**blender-support**](https://github.com/oddwavelab/blender-support/issues) | Public issue tracker and support hub for Oddwave Lab Blender Extensions (*Orbit Planets*, *Hardline Lite*) |
 
 ### Free Browser Labs & Flagships
