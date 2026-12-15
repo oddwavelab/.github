@@ -12,6 +12,10 @@
 | :--- | :--- |
 | [**oddwave-sky-forge-importers**](https://github.com/oddwavelab/oddwave-sky-forge-importers) | Free MIT-licensed Blender, Unity 6 URP, and Godot 4 importers for 8K 16-bit EXR space HDRIs |
 | [**oddwave-exr-viewer**](https://github.com/oddwavelab/oddwave-exr-viewer) | Free MIT-licensed browser 16/32-bit OpenEXR (.exr) viewer & exposure checker for Blender multilayer, AgX/ACES, PIZ/DWAA & NaN/Inf |
+| [**signal-forge-starter-kits**](https://github.com/oddwavelab/signal-forge-starter-kits) | Unity 6 & Godot 4 starter integration guides and DSP reference for Signal Forge sci-fi UI sound generator |
+| [**unity-urp-outline-pro-benchmarks**](https://github.com/oddwavelab/unity-urp-outline-pro-benchmarks) | Unity 6 URP 17 RenderGraph outline, tactical X-ray hatching & scan pulse benchmarks and docs |
+| [**oddwave-orbit-planets-blender**](https://github.com/oddwavelab/oddwave-orbit-planets-blender) | Blender 5.2+/5.3+ procedural 3D planets, shadowed rings & 4K fulldome documentation and gallery |
+| [**oddwave-unity-space-shaders**](https://github.com/oddwavelab/oddwave-unity-space-shaders) | Technical reference & live WebGL demos for Oddwave Lab Unity 6 URP 17 space shaders and HUD tools |
 | [**blender-support**](https://github.com/oddwavelab/blender-support/issues) | Public issue tracker and support hub for Oddwave Lab Blender Extensions (*Orbit Planets*, *Hardline Lite*) |
 
 ### Free Browser Labs & Flagships
